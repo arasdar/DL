@@ -1,15 +1,15 @@
 # Deep Learning (DL) and Neural Networks (NN)
-This repository is dedicated to implementing DL/NN-related materials such as MLP (Backpropagation), CNN (ConvNet), and RNN (LSTM, GRU, Attention).
+This repository is dedicated to implementing DL/NN-related materials, such as MLPs (Backpropagation), CNNs (ConvNet), and RNNs (LSTM, GRU, Attention).
 
-On top of the existing approaches, my own implemented DL algorithms were also extensively added to this repository, such as NN, CNN, and RNN folders and Python Notebook files ('.ipynb') for better readability and maintainability. 
+In addition to the existing approaches, I also added my own implementations of DL algorithms to this repository, including NN, CNN, and RNN folders and Python Notebook files ('.ipynb') for better readability and maintainability. 
 
-This repository will be continuously improved, maintained, and debugged over time, but is meant for learning and prototyping DL approaches and NOT for production.
+This repository will be continuously improved, maintained, and debugged over time, but it is meant for learning and prototyping DL approaches, NOT for production.
 
 You can use this repository to better study and learn the theoretical foundations of deep learning in Neural Networks in practice, such as data preparation, building neural network architectures, backpropagation-based learning approaches, and running training sessions for deep NN architectures. 
 
 #### Neural Network Architectures
 1. Convolutional NN
-2. Feed Forward NN
+2. Feedforward NN
 3. Recurrent NN
 4. LSTM NN
 5. GRU NN: There are modified GRUs available as well.
@@ -28,7 +28,7 @@ You can use this repository to better study and learn the theoretical foundation
 7. Adam RNN
 
 #### Loss/Error functions
-1. Cross Entropy
+1. Cross-Entropy
 2. Hinge Loss
 3. Squared Loss
 4. L1 Regression
@@ -67,8 +67,8 @@ You can use this repository to better study and learn the theoretical foundation
 3. RNN by Wiseodd
 3. RNN for script-generation- Deep Unsupervised Learning
 4. RNN for sequence-to-sequence (seq2seq) learning for langugae translation
-5. GAN for face generation on CelebA and MNIST dataset
-6. CNN for image classification on CIFAR dataset.
+5. GAN for face generation on CelebA and MNIST datasets
+6. CNN for image classification on the CIFAR dataset.
 7. RNN for time-series data or historical data sequence learning
 
 ### Datasets
@@ -77,7 +77,9 @@ You can use this repository to better study and learn the theoretical foundation
 6. CIFAR - automatic download
 
 ### Cloud computing guidance/how-to
-1. Floydhub
+1. FloydHub
+2. AWS (Amazon)
+3. GCP (Google)
 
 ### DL Courses
 1. Courses directly related to DL
@@ -91,5 +93,5 @@ You can use this repository to better study and learn the theoretical foundation
 
 ## License
 This repository is licensed under the License <http://unlicense.org>.
-The WISEODD repository inspires this repository's implementation.
+The WISETODD repository inspires this repository's implementation.
 Andrej Karpathy's implementation also inspires this repository.
