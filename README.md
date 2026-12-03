@@ -1,4 +1,5 @@
-# Deep Learning (DL) and Neural Networks (NN)
+# Artificial Intelligence and Machine Learning (AI/ML)
+# Artificial Neural Networks and Deep Learning (ANN/DL)
 This repository is dedicated to implementing DL/NN-related materials, such as MLPs (Backpropagation), CNNs (ConvNet), and RNNs (LSTM, GRU, Attention).
 
 In addition to the existing approaches, I also added my own implementations of DL algorithms to this repository, including NN, CNN, and RNN folders and Python Notebook files ('.ipynb') for better readability and maintainability. 
@@ -7,7 +8,7 @@ This repository will be continuously improved, maintained, and debugged over tim
 
 You can use this repository to better study and learn the theoretical foundations of deep learning in Neural Networks in practice, such as data preparation, building neural network architectures, backpropagation-based learning approaches, and running training sessions for deep NN architectures. 
 
-#### Neural Network Architectures
+#### Artificial Neural Network Architectures (NN)
 1. Convolutional NN
 2. Feedforward NN
 3. Recurrent NN
@@ -19,7 +20,7 @@ You can use this repository to better study and learn the theoretical foundation
 10. Deep GRU: Its deep modified versions are also available.
 
 #### Optimization algorithms: Backprop-based learning
-1. SGD
+1. SGD (Stochastic Gradient Descent)
 2. Momentum SGD
 3. Nesterov Momentum
 4. Adagrad
@@ -27,12 +28,13 @@ You can use this repository to better study and learn the theoretical foundation
 6. Adam
 7. Adam RNN
 
-#### Loss/Error functions
-1. Cross-Entropy
+#### Loss/Error functions: Objective function
+1. Cross-Entropy (Min Cross-Entropy)
 2. Hinge Loss
-3. Squared Loss
+3. Squared Loss (Min/Mean Squared Error)
 4. L1 Regression
 5. L2 Regression
+6. Correlation Loss (Max Cross-Correlation)
 
 #### Regularization
 1. Dropout
@@ -40,7 +42,7 @@ You can use this repository to better study and learn the theoretical foundation
 3. Dropout SELU
 
 #### Nonlinearities
-1. ReLU
+1. ReLU (Rectified Linear Unit)
 2. Leaky ReLU
 3. Sigmoid
 4. Tanh
@@ -87,9 +89,9 @@ You can use this repository to better study and learn the theoretical foundation
 
 ## Run
 1. Install Anaconda
-2. Do conda env create
+2. Create a conda environment
 3. Enter: source activate arasdar-DL-env
-4. To run, you can use either the ipynb files or the python files. 
+4. To run, you can use either the ".ipynb" files or the Python files. 
 
 ## License
 This repository is licensed under the License <http://unlicense.org>.
